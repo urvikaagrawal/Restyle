@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restyle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<main class="extension">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Restyle</h1>
+        <button class="power-toggle">ON</button>
+    </header>
+
+    <p class="tagline">
+        Make all websites look like yours.
+    </p>
+
+
+    <!-- APPEARANCE SECTION -->
+<section class="appearance">
+
+    <div class="font-section">
+        <h2>Font</h2>
+
+        <label>
+            <input type="radio" name="font" value="sans" checked>
+            Sans Serif [Aa]
+        </label>
+
+        <label>
+            <input type="radio" name="font" value="serif">
+            Serif [Aa]
+        </label>
+    </div>
+
+    <div class="size-section">
+        <h2>Font Size</h2>
+
+        <div class="slider-control">
+            <input type="range" min="12" max="32" value="16" id="fontSize">
+            <span id="fontSizeValue">16</span>
+        </div>
+
+        <h2>Line Spacing</h2>
+
+        <div class="slider-control">
+            <input type="range" min="1" max="3" step="0.05" value="1.6" id="lineSpacing">
+            <span id="lineSpacingValue">1.6</span>
+        </div>
+    </div>
+
+</section>
+
+    <!-- DISPLAY SECTION -->
+    <section class="display">
+
+        <h2>Display</h2>
+
+        <div class="setting">
+            <label for="darkMode">Dark Mode</label>
+            <input type="checkbox" id="darkMode">
+        </div>
+
+        <div class="setting">
+            <label for="minimalMode">Minimal Mode</label>
+            <input type="checkbox" id="minimalMode">
+        </div>
+
+    </section>
+
+
+    <!-- ACTION BUTTONS -->
+    <footer class="actions">
+
+        <button class="apply">
+            Apply Changes
+        </button>
+
+        <button class="reset">
+            Reset to Default
+        </button>
+
+    </footer>
+
+</main>
+
+</body>
+</html>

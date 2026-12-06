@@ -1,0 +1,335 @@
+
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Extension window */
+.body {
+    width: 360px;
+    height: 460px;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;}
+
+/* Main container */
+.extension {
+    width: 360px;
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+/* Font heading */
+.font-section h2 {
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+/* Font Size and Line Spacing headings */
+.size-section h2 {
+    font-size: 14px;
+    font-weight: bolder;
+}
+
+/* Display heading */
+.display h2 {
+    font-size: 18px;
+    font-weight: bolder;
+
+}
+
+}
+.power-toggle {
+    padding: 6px 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.extension {
+    width: 360px;
+    min-height: 460px;
+    padding: 25px;
+}
+
+/* APPEARANCE SECTION */
+
+.appearance {
+    display: flex;
+    align-items: stretch;
+
+    margin-top: 35px;
+    padding: 18px 16px;
+
+    border: 2px solid #a77e69;
+    border-radius: 35px;
+}
+
+.font-section, .size-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.font-section {
+    padding-right: 14px;
+}
+
+.size-section {
+    border-left: 2px solid #a77e69;
+    padding-left: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.size-section h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.font-section label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.font-section input[type="radio"] {
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border: 1.5px solid #a77e69;
+    border-radius: 3px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.font-section input[type="radio"]:checked {
+    background-color: #a77e69;
+}
+
+
+.size-section input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+    accent-color: #8b6652;
+}
+
+
+/* SLIDER AND VALUE ALIGNMENT */
+
+.slider-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.slider-control input[type="range"] {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    cursor: pointer;
+    accent-color: #8b6652;
+}
+
+
+.slider-control span {
+    font-size: 12px;
+    color: #72513f;
+    font-variant-numeric: tabular-nums;
+}
+
+.font-section {
+    flex: 0 0 105px;
+}
+
+.size-section {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Main heading */
+.header h1 {
+    line-height: 1.3;
+}
+
+/* Tagline */
+.tagline {
+    line-height: 1.6;
+}
+
+/* Section headings */
+.font-section h2, .size-section h2, .display h2 {
+    line-height: 1.5;
+}
+
+/* Labels and option text */
+.font-section label, .setting label {
+    line-height: 1.8;
+}
+
+/* Display section */
+.display {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+   
+}
+
+/* Individual settings */
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* Toggle checkboxes */
+.setting input[type="checkbox"] {
+    accent-color: #8b6652;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Action buttons */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* Apply button */
+.apply {
+    padding: 12px;
+    background-color: #8b6652;
+    color: white;
+    border: 1px solid #8b6652;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Reset button */
+.reset {
+    padding: 10px;
+    background-color: transparent;
+    color: #8b6652;
+    border: 1px solid #8b6652;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.display {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.setting input[type="checkbox"] {
+    accent-color: #8b6652;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+.apply {
+    padding: 12px;
+    background-color: #8b6652;
+    color: white;
+    border: 1px solid #8b6652;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 30px;
+}
+.reset {
+    align-self: center;
+    width: auto;
+
+    padding: 5px 10px;
+
+    background-color: transparent;
+    color: #8b6652;
+
+    border: none;
+
+    font-family: arial , sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.apply:hover {
+    background-color: #72513f;
+}
+
+.reset:hover {
+    background-color: #f3ece7;
+}
+
+.apply {
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.apply:hover {
+    background-color: #72513f;
+}
+
+
+.header h1 {
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+.tagline {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+.font-section h2,
+.size-section h2,
+.display h2 {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
