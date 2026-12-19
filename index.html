@@ -8,17 +8,18 @@
 
 <body>
 
+
 <main class="extension">
 
     <!-- HEADER -->
     <header class="header">
-        <h1>Restyle</h1>
-        <button
-            class="power-toggle is-on"
-            id="powerToggle"
-            aria-label="Toggle extension"
-            aria-pressed="true">
-        </button>
+    <h1>Restyle</h1>
+
+        <label class="power-toggle">
+            <input type="checkbox" id="powerToggle" checked>
+            <span class="power-slider"></span>
+        </label>
+        
     </header>
 
     <p class="tagline">
@@ -54,7 +55,7 @@
         <h2>Line Spacing</h2>
 
         <div class="slider-control">
-            <input type="range" min="1" max="3" step="0.05" value="1.6" id="lineSpacing">
+            <input type="range" min="1" max="3" step="0.1" value="1.6" id="lineSpacing">
             <span id="lineSpacingValue">1.6</span>
         </div>
     </div>
@@ -93,6 +94,6 @@
     </footer>
 
 </main>
-
+<script src="script.js"></script>
 </body>
 </html>
