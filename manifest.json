@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Restyle",
+    "version": "1.0",
+    "description": "Customize the appearance of websites to match your style.",
+    "permissions": ["activeTab", "tabs"],
+
+    "action": {
+        "default_popup": "index.html"
+    },
+
+    "content_scripts": [
+    {
+        "matches": [
+            "http://*/*",
+            "https://*/*"
+        ],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+    }
+]
+
+}
+
+

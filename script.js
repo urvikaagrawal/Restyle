@@ -1,26 +1,52 @@
-console.log("ReStyle is ready!");
+console.log("Restyle is ready!");
+console.log("SCRIPT JS IS RUNNING!");
 
 const applyButton = document.querySelector(".apply");
 
+
 applyButton.addEventListener("click", function() {
 
-    const selectedFont = document.querySelector('input[name="font"]:checked').value;
+    const selectedFont = document.querySelector(
+        'input[name="font"]:checked'
+    ).value;
 
     const selectedFontSize = fontSize.value;
-
     const selectedLineSpacing = lineSpacing.value;
 
     const darkMode = document.querySelector("#darkMode").checked;
-
     const minimalMode = document.querySelector("#minimalMode").checked;
 
-    console.log("Selected Font:", selectedFont);
-    console.log("Font Size:", selectedFontSize);
-    console.log("Line Spacing:", selectedLineSpacing);
-    console.log("Dark Mode:", darkMode);
-    console.log("Minimal Mode:", minimalMode);
+    const settings = {
+        font: selectedFont,
+        fontSize: selectedFontSize,
+        lineSpacing: selectedLineSpacing,
+        darkMode: darkMode,
+        minimalMode: minimalMode
+    };
+
+    chrome.tabs.query(
+        { active: true, currentWindow: true },
+        function(tabs) {
+
+            chrome.tabs.sendMessage(tabs[0].id, {
+                action: "apply",
+                settings: settings
+            }, function(response) {
+
+                if (chrome.runtime.lastError) {
+                    console.error(chrome.runtime.lastError.message);
+                    return;
+                }
+
+                console.log("Settings applied!");
+            });
+
+        }
+    );
 
 });
+
+
 
 const resetButton = document.querySelector(".reset");
 
@@ -68,6 +94,6 @@ powerToggle.addEventListener("change", function() {
         control.disabled = !powerToggle.checked;
     });
 
-    console.log("ReStyle is", powerToggle.checked ? "ON" : "OFF");
+    console.log("Restyle is", powerToggle.checked ? "ON" : "OFF");
 
 });
